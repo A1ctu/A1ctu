@@ -1,16 +1,25 @@
-## Hi there 👋
+# Arcturus
 
-<!--
-**A1ctu/A1ctu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Developer | Web Development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+I'm a developer in progress, interested in technology, software engineering, and building meaningful projects.
+
+### Currently Learning
+- HTML
+- CSS
+- JavaScript
+
+### Interests
+- Web Development
+- Software Engineering
+- Technology
+
+### Projects
+- [MONOGRAPH](#)
+
+---
+
+*Building ideas into reality.*
